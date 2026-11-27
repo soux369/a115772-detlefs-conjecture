@@ -57,6 +57,18 @@ the explicit counterexample above. See `PROOF.md` for details.
    python3 verify.py
    ```
 
+## Prior work / independent discovery
+
+Independently, Blake Stone published a proof of this strict inclusion
+earlier the same day, on 2026-11-27 (committed 03:53 UTC):
+[Two strict containments for ordinary and carryless binary products](https://github.com/blakestone-x/math/blob/main/A115772/README.md).
+Stone's proof of the inclusion uses a different argument (a bitwise-majority
+/ track argument, which also generalizes to all strides), and the same
+counterexample 325. The work in this repository was carried out without
+knowledge of Stone's note; the agreement was noticed only after both were
+public, and it serves as a strong cross-check. This repository's
+contribution is the automaton-based proof and its Lean 4 formalization.
+
 ## Provenance
 
 The proof, the counterexample search and the Lean formalization were produced
